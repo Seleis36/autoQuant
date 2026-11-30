@@ -107,6 +107,22 @@ Bars carry `Open/High/Low/Close` on the **mid** (so returns are spread-neutral),
 the time you traded rather than a flat number — the profile is keyed by hour of day
 precisely because 03:00 and 13:00 are not the same market.
 
+**Daily bid/ask candles with volume, every day since 2010 (added 2026-11-30).**
+`code/fx-majors/shared/fetch_duka_daily.py` pulls Dukascopy's one-file-per-year daily
+candles (`{SYM}/{YYYY}/{BID|ASK}_candles_day_1.bi5`, ~300 requests for nine pairs over
+16 years) into `data/<SYM>_duka_1d.parquet` (EURUSD GBPUSD USDJPY AUDUSD USDCAD USDCHF
+NZDUSD USDNOK USDSEK). A candle stamped D is the UTC day D, so its close is the quote
+at 00:00 UTC D+1. `on_fx_rows(d, fx_index)` aggregates candles onto `=X` rows: the
+Monday row spans Friday, Saturday and Sunday, and volume is summed. The result is the
+00:00 UTC mid, Dukascopy's own traded volume, and the half-spread at that print, measured
+every day.
+
+**`=X` before 2010-08 is not the 00:00 UTC quote.** Against the Dukascopy 00:00 UTC
+mid, EURUSD=X daily returns correlate ≈ 0 month by month from Jan to Jul 2010 (no lag
+fixes it), 0.9-0.96 in Aug-Oct 2010, and 0.98-1.00 from Nov 2010 on (USDJPY is the same).
+Slow strategies do not care. A daily signal backtested on `=X` over 2010 is partly
+trading a different print, so start daily FX backtests in 2010-08 or use the Dukascopy mid.
+
 ---
 
 ## 3. Point-in-time macro — `fetch_alfred.py`
