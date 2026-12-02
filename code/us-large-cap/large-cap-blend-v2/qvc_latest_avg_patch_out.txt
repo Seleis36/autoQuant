@@ -1,0 +1,4 @@
+QVC shipped  : {'FULL': np.float64(0.632), 'IS': np.float64(1.157), 'OOS': np.float64(0.404), 'gross': np.float64(0.675), 'cagr': np.float64(0.016), 'mdd': np.float64(-0.056), 'vol': np.float64(0.026), 'turn': np.float64(2.275)}
+QVC versioned: {'FULL': np.float64(0.625), 'IS': np.float64(1.132), 'OOS': np.float64(0.405), 'gross': np.float64(0.668), 'cagr': np.float64(0.016), 'mdd': np.float64(-0.055), 'vol': np.float64(0.026), 'turn': np.float64(2.284)}
+daily corr 0.9999, mean |dW| per day 0.00274, max 0.0079
+versioned truncation diff at 2016-04-29: 8.67e-19

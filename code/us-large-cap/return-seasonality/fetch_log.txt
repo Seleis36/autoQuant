@@ -1,0 +1,212 @@
+$ABNB: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$ABBV: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$ADT: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$AMCR: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$ALLE: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$AMTM: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+
+6 Failed downloads:
+['ABNB', 'ABBV', 'ADT', 'AMCR', 'ALLE', 'AMTM']: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+40 / 646 34
+$APO: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$ANET: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$APTV: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$BEAM: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$APP: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$BHF: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$ARES: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$APC: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+
+8 Failed downloads:
+['APO', 'ANET', 'APTV', 'BEAM', 'APP', 'BHF', 'ARES', 'APC']: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+80 / 646 66
+$BMC: No data found, symbol may be delisted
+$CAM: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$CEG: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$CBE: No data found, symbol may be delisted
+$CDW: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$CBOE: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$CCE: No data found, symbol may be delisted
+$CFG: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$CARR: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+
+9 Failed downloads:
+['BMC', 'CBE', 'CCE']: No data found, symbol may be delisted
+['CAM', 'CEG', 'CDW', 'CBOE', 'CFG', 'CARR']: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+120 / 646 97
+$CPRI: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$COIN: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$COTY: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$CPAY: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$CTVA: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$CZR: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$CVNA: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$CRWD: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+
+8 Failed downloads:
+['CPRI', 'COIN', 'COTY', 'CPAY', 'CTVA', 'CZR', 'CVNA', 'CRWD']: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+160 / 646 129
+$ENPH: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$DASH: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$DOW: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$DELL: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$EMC: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$DDOG: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+
+6 Failed downloads:
+['ENPH', 'DASH', 'DOW', 'DELL', 'EMC', 'DDOG']: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+200 / 646 163
+$EPAM: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$ETSY: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$EXE: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$FDXF: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$FANG: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$FOX: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$FBIN: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$FCPT: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+
+8 Failed downloads:
+['EPAM', 'ETSY', 'EXE', 'FDXF', 'FANG', 'FOX', 'FBIN', 'FCPT']: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+240 / 646 195
+$FOXA: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$FTV: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$GNRC: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$HAR: No data found, symbol may be delisted
+$HLT: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$GDDY: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$GEHC: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$HII: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$GM: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$GEV: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$HCA: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+
+11 Failed downloads:
+['FOXA', 'FTV', 'GNRC', 'HLT', 'GDDY', 'GEHC', 'HII', 'GM', 'GEV', 'HCA']: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+['HAR']: No data found, symbol may be delisted
+280 / 646 224
+$INVH: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$HOOD: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$HWM: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$IQV: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$JAVA: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$HONA: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$HPE: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+
+7 Failed downloads:
+['INVH', 'HOOD', 'HWM', 'IQV', 'JAVA', 'HONA', 'HPE']: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+320 / 646 257
+$KEYS: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$LIFE: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$KKR: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$LITE: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$LW: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$KHC: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$KMI: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$KVUE: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+
+8 Failed downloads:
+['KEYS', 'LIFE', 'KKR', 'LITE', 'LW', 'KHC', 'KMI', 'KVUE']: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+360 / 646 289
+$MRNA: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$LYB: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$MI: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$META: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$MEE: No data found, symbol may be delisted
+$MMI: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$MOLX: No data found, symbol may be delisted
+$MPC: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+
+8 Failed downloads:
+['LYB', 'MRNA', 'MI', 'META', 'MMI', 'MPC']: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+['MEE', 'MOLX']: No data found, symbol may be delisted
+400 / 646 321
+$NWSA: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$NFX: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$NWS: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$OGN: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$NAVI: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$NXPI: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$NOW: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$NE: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$NCLH: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+
+9 Failed downloads:
+['NWSA', 'NFX', 'NWS', 'OGN', 'NAVI', 'NXPI', 'NOW', 'NE', 'NCLH']: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+440 / 646 352
+$PSX: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$PLTR: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$PAYC: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$PBG: No data found, symbol may be delisted
+$PANW: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$OTIS: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$POM: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$PCL: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$PARA: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$PSKY: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+
+10 Failed downloads:
+['PLTR', 'PSX', 'PAYC', 'PANW', 'OTIS', 'POM', 'PCL', 'PARA', 'PSKY']: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+['PBG']: No data found, symbol may be delisted
+480 / 646 382
+$RX: No data found, symbol may be delisted
+$SHLD: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$QRVO: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$PYPL: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$PTV: No data found, symbol may be delisted
+$Q: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$S: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$SE: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$SBNY: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$SEDG: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$SII: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$RDDT: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+
+12 Failed downloads:
+['RX', 'PTV']: No data found, symbol may be delisted
+['SHLD', 'QRVO', 'PYPL', 'Q', 'S', 'SE', 'SBNY', 'SEDG', 'SII', 'RDDT']: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+520 / 646 410
+$SUN: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$SOLS: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$SNDK: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$TE: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$SPLS: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$STI: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$SYF: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$SOLV: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+
+8 Failed downloads:
+['SUN', 'SOLS', 'SNDK', 'TE', 'SPLS', 'STI', 'SYF', 'SOLV']: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+560 / 646 442
+$TRGP: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$VEEV: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$TSLA: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$TIE: No data found, symbol may be delisted
+$UBER: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$TTD: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$TLAB: No data found, symbol may be delisted
+$TRIP: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$UA: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+
+9 Failed downloads:
+['TRGP', 'VEEV', 'TSLA', 'UBER', 'TTD', 'TRIP', 'UA']: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+['TIE', 'TLAB']: No data found, symbol may be delisted
+600 / 646 473
+$VRT: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$VNT: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$VST: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$VICI: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$XYL: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$WDAY: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$WBD: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$VLTO: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+
+8 Failed downloads:
+['VRT', 'VNT', 'VST', 'VICI', 'XYL', 'WDAY', 'WBD', 'VLTO']: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+640 / 646 505
+$ZTS: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+$XYZ: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+
+2 Failed downloads:
+['ZTS', 'XYZ']: Data doesn't exist for startDate = 631170000, endDate = 1263013200
+646 / 646 509
+(5048, 509) -> /home/seleis/autoQuant/data/SP500_close_pre2010.parquet
