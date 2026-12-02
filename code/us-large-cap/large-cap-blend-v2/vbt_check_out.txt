@@ -1,0 +1,2 @@
+research engine W/3: full 1.249 IS 2.032 OOS 0.901
+vectorbt        W/3: full 1.198 IS 1.969 OOS 0.854  daily corr 0.999

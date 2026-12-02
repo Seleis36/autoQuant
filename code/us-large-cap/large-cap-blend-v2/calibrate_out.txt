@@ -1,0 +1,38 @@
+RM {'FULL': np.float64(0.634), 'IS': np.float64(0.614), 'OOS': np.float64(0.65), 'gross': np.float64(0.694), 'cagr': np.float64(0.064), 'mdd': np.float64(-0.169), 'vol': np.float64(0.106), 'turn': np.float64(12.686)} avg gross 2.36
+QVC {'FULL': np.float64(0.632), 'IS': np.float64(1.157), 'OOS': np.float64(0.404), 'gross': np.float64(0.675), 'cagr': np.float64(0.016), 'mdd': np.float64(-0.056), 'vol': np.float64(0.026), 'turn': np.float64(2.275)} avg gross 0.84
+TXT {'FULL': np.float64(0.528), 'IS': np.float64(0.864), 'OOS': np.float64(0.363), 'gross': np.float64(0.653), 'cagr': np.float64(0.012), 'mdd': np.float64(-0.042), 'vol': np.float64(0.023), 'turn': np.float64(5.647)} avg gross 1.02
+REC {'FULL': np.float64(0.461), 'IS': np.float64(0.661), 'OOS': np.float64(0.409), 'gross': np.float64(0.594), 'cagr': np.float64(0.027), 'mdd': np.float64(-0.12), 'vol': np.float64(0.062), 'turn': np.float64(16.395)} avg gross 0.16
+SEAS {'FULL': np.float64(0.811), 'IS': np.float64(1.339), 'OOS': np.float64(0.461), 'gross': np.float64(1.005), 'cagr': np.float64(0.05), 'mdd': np.float64(-0.124), 'vol': np.float64(0.063), 'turn': np.float64(24.081)} avg gross 1.00
+
+IS equal-risk weights {'RM': 0.06, 'QVC': 0.325, 'TXT': 0.349, 'REC': 0.159, 'SEAS': 0.108}  leverage x6.98
+MULT = {'RM': 0.418, 'QVC': 2.266, 'TXT': 2.436, 'REC': 1.107, 'SEAS': 0.752}
+v2 @ 2.0 bp: {'FULL': np.float64(1.361), 'IS': np.float64(2.189), 'OOS': np.float64(0.995), 'gross': np.float64(1.436), 'cagr': np.float64(0.192), 'mdd': np.float64(-0.189), 'vol': np.float64(0.136), 'turn': np.float64(50.555)}
+v2 @ 10.0 bp: {'FULL': np.float64(1.062), 'IS': np.float64(1.767), 'OOS': np.float64(0.744), 'gross': np.float64(1.436), 'cagr': np.float64(0.145), 'mdd': np.float64(-0.233), 'vol': np.float64(0.136), 'turn': np.float64(50.555)}
+v2 yearly Sharpe: {2011: 3.96, 2012: 1.22, 2013: 1.35, 2014: 2.51, 2015: 1.21, 2016: 0.87, 2017: 3.31, 2018: 1.99, 2019: 0.37, 2020: 1.25, 2021: 2.28, 2022: -0.7, 2023: 0.83, 2024: 1.32, 2025: 0.13, 2026: 0.52}
+v2 max DD -0.206, CAGR 0.174
+v2 latest gross 3.85 names 498
+
+weight-level blends, 5 bp:
+                    FULL     IS    OOS  gross   cagr    mdd    vol    turn  avg_gross  max_gross  oos_vol  avg_net
+blend                                                                                                             
+v2: five sleeves   1.249  2.032  0.901  1.436  0.174 -0.206  0.136  50.555      4.364      6.394    0.159    0.274
+v1: deployed four  0.998  1.564  0.770  1.147  0.140 -0.231  0.141  41.969      4.443      6.297    0.167    0.300
+v2 without RM      1.105  2.041  0.740  1.300  0.165 -0.218  0.148  57.565      4.843      6.833    0.177    0.236
+v2 without QVC     1.190  1.769  0.903  1.414  0.154 -0.205  0.127  56.642      4.139      6.648    0.146    0.128
+v2 without TXT     1.249  1.929  0.924  1.433  0.167 -0.163  0.130  47.846      3.251      5.893    0.150    0.277
+v2 without REC     1.167  1.864  0.808  1.306  0.150 -0.186  0.126  34.934      4.532      5.253    0.144    0.292
+
+sleeve corr FULL:
+        RM   QVC   TXT   REC  SEAS
+RM    1.00  0.04  0.22 -0.08 -0.06
+QVC   0.04  1.00  0.34  0.04  0.01
+TXT   0.22  0.34  1.00 -0.01 -0.04
+REC  -0.08  0.04 -0.01  1.00  0.01
+SEAS -0.06  0.01 -0.04  0.01  1.00
+OOS:
+        RM   QVC   TXT   REC  SEAS
+RM    1.00 -0.00  0.23 -0.09 -0.08
+QVC  -0.00  1.00  0.43  0.05  0.02
+TXT   0.23  0.43  1.00  0.01 -0.06
+REC  -0.09  0.05  0.01  1.00  0.02
+SEAS -0.08  0.02 -0.06  0.02  1.00
