@@ -52,6 +52,8 @@ import os
 import shutil
 import subprocess
 import sys
+import fcntl
+import tempfile
 import time
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
@@ -94,6 +96,11 @@ MEMBERSHIP_EVERY_S = 6 * 3600
 PRICES_EVERY_S = 20 * 60
 FETCH_TIMEOUT_S = {"actions": 30 * 60, "xbrl": 60 * 60, "filings": 90 * 60, "changes": 5 * 60}
 MAX_EDGAR_AGE_DAYS = 7             # refuse to trade on fundamentals/filings older than this
+# The full-history panel peaks at ~2.3 GB. It is built in a child process (`--weights`) so
+# the daemon gets the memory back when the child exits, and under a lock shared with the v2
+# runner so the two panels are never in memory at the same time on the 3.8 GB desk.
+COMPUTE_LOCK = os.path.join(LIVE_UNIVERSE, ".compute.lock")
+WEIGHTS_TIMEOUT_S = 60 * 60
 NY = ZoneInfo("America/New_York")
 
 
@@ -323,6 +330,54 @@ def _refresh_edgar(bar):
             raise RuntimeError(f"{f} is {age:.1f} days old -- its fetcher has been failing")
 
 
+def _weights_row(bar_iso: str, out_path: str):
+    """`runner.py --weights <bar> <out.json>`: the blend row for `bar`, non-zero weights only."""
+    bar = pd.Timestamp(bar_iso)
+    X = blend.panel_inputs()
+    X = {k: (v.loc[:bar] if k != "sector" else v) for k, v in X.items()}
+    if X["close"].index[-1] != bar:
+        raise SystemExit(f"panel ends {X['close'].index[-1].date()}, expected {bar.date()}")
+    W = blend.blend_weights(X)
+    row = W.loc[bar]
+    if row.isna().any():
+        raise SystemExit(f"NaN weights on {bar.date()}: {row[row.isna()].index.tolist()[:10]}")
+    with open(out_path, "w") as fh:
+        json.dump({t: float(v) for t, v in row.items() if v != 0.0}, fh)
+
+
+def _blend_row(bar) -> dict:
+    """Run `_weights_row` in a child process (see COMPUTE_LOCK) and return its weights."""
+    t0 = time.time()
+    fd, out_path = tempfile.mkstemp(prefix="lc-weights-", suffix=".json")
+    os.close(fd)
+    lock = open(COMPUTE_LOCK, "a")
+    try:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        waited = time.time() - t0
+        try:
+            r = subprocess.run([sys.executable, os.path.abspath(__file__), "--weights",
+                                bar.date().isoformat(), out_path],
+                               capture_output=True, text=True, timeout=WEIGHTS_TIMEOUT_S)
+        except subprocess.TimeoutExpired:
+            raise RuntimeError(f"weights for {bar.date()} timed out after {WEIGHTS_TIMEOUT_S}s")
+        if r.returncode != 0:
+            err = (r.stderr or "").strip().splitlines()
+            log.warning("weights child stderr:\n%s", "\n".join(err[-20:]))
+            raise RuntimeError(f"weights for {bar.date()} failed (rc {r.returncode}): "
+                               f"{err[-1] if err else 'no stderr'}")
+        with open(out_path) as fh:
+            row = json.load(fh)
+    finally:
+        lock.close()
+        try:
+            os.unlink(out_path)
+        except OSError:
+            pass
+    log.info("weights for %s computed in a child process (%.0fs, %.0fs waiting for the lock)",
+             bar.date(), time.time() - t0 - waited, waited)
+    return row
+
+
 def compute_weights(now):
     """Target weights to hold from the `bar` close to the next, per spec.md."""
     bar = pd.Timestamp(current_bar(now))
@@ -333,15 +388,7 @@ def compute_weights(now):
     if not _in_session(pd.Timestamp(now).tz_convert(NY)):
         _refresh_edgar(bar.date().isoformat())
 
-    X = blend.panel_inputs()
-    X = {k: (v.loc[:bar] if k != "sector" else v) for k, v in X.items()}
-    if X["close"].index[-1] != bar:
-        raise RuntimeError(f"panel ends {X['close'].index[-1].date()}, expected {bar.date()}")
-    W = blend.blend_weights(X)
-    row = W.loc[bar]
-    if row.isna().any():
-        raise RuntimeError(f"NaN weights on {bar.date()}: {row[row.isna()].index.tolist()[:10]}")
-    out = {t: float(v) for t, v in row.items() if v != 0.0}
+    out = _blend_row(bar)
     for t in BOOK.symbols:                       # close anything the book holds but the row drops
         out.setdefault(t, 0.0)
     log.info("bar %s: %d names, gross %.2f, net %+.3f", bar.date(), sum(1 for v in out.values() if v),
@@ -360,6 +407,10 @@ def _initial_symbols():
 
 if __name__ == "__main__" and len(sys.argv) > 2 and sys.argv[1] == "--fetch":
     _run_fetcher(sys.argv[2])
+    sys.exit(0)
+
+if __name__ == "__main__" and len(sys.argv) > 3 and sys.argv[1] == "--weights":
+    _weights_row(sys.argv[2], sys.argv[3])
     sys.exit(0)
 
 SYMBOLS = _initial_symbols()
